@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#F5F5F5">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:id="@+id/txtDetHospName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Hospital Name"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="8dp" />
+
+        <TextView
+            android:id="@+id/txtDetHospAddress"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Address"
+            android:layout_marginBottom="4dp" />
+
+        <TextView
+            android:id="@+id/txtDetHospLocation"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Location Details"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/txtDetBloodType"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Blood Type Required"
+            android:textColor="#E74C3C"
+            android:textStyle="bold"
+            android:textSize="18sp"
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/lblMessageLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emergency Details:"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDetDetails"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Details go here..."
+            android:layout_marginBottom="16dp" />
+
+        <TextView
+            android:id="@+id/lblContactLabel"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Emergency Contact Number:"
+            android:textStyle="bold" />
+
+        <TextView
+            android:id="@+id/txtDetContact"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Phone number..."
+            android:textSize="18sp"
+            android:textColor="#2980B9"
+            android:textStyle="bold"
+            android:layout_marginBottom="24dp" />
+
+        <Button
+            android:id="@+id/btnAcceptRequest"
+            style="@style/StandardButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="I am available to Donate" />
+
+        <Button
+            android:id="@+id/btnBackToDashboard"
+            style="@style/StandardButtonStyle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            android:text="Back" />
+
+    </LinearLayout>
+</ScrollView>

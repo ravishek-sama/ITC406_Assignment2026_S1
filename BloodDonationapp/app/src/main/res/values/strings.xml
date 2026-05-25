@@ -1,0 +1,29 @@
+<resources>
+    <string name="app_name">BloodLink</string>
+    <string name="login">Login</string>
+    <string name="register">Register</string>
+    <string name="email">Email</string>
+    <string name="password">Password</string>
+    <string name="new_user_register">New User? Register</string>
+    <string name="create_account">Create Account</string>
+    <string name="full_name">Full Name</string>
+    <string name="age">Age</string>
+    <string name="male">Male</string>
+    <string name="female">Female</string>
+    <string name="phone_number">Phone Number</string>
+    <string name="diabetes">Diabetes</string>
+    <string name="hypertension">Hypertension</string>
+    <string name="staff_dashboard">Staff Dashboard</string>
+    <string name="new_emergency">New Emergency</string>
+    <string name="manage_hospital">Manage Hospital Details</string>
+    <string name="available_donors">Available Donors</string>
+    <string name="hospital_details">Hospital Details</string>
+    <string name="hospital_name">Hospital Name</string>
+    <string name="full_address">Full Address</string>
+    <string name="contact_number">Contact Number</string>
+    <string name="location_specifics">Specific Location (e.g. Landmark, Floor)</string>
+    <string name="save_details">Save Details</string>
+    <string name="emergency_details">Emergency Details</string>
+    <string name="send_request">Send Request to Donors</string>
+    <string name="on_my_way">I am on my way!</string>
+</resources>
